@@ -54,6 +54,22 @@ flowchart LR
 - Connected AI-assisted workflows to Jira and Confluence through governed Model Context Protocol integrations and team-aware configuration.
 - Supported multiple AI clients, including GitHub Copilot, Claude Code and Cursor, using a shared skill library.
 
+### Selected platform screenshots
+
+These original interface excerpts show the delivery hierarchy and feature browsing experience. Identifying work-item details are obscured.
+
+#### Program delivery hierarchy
+
+![Program dashboard showing initiative, project, feature and epic hierarchy](ChatGPT%20Image%20Dec%202%2C%202026%2C%2004_49_51%20PM.webp)
+
+A unified hierarchy connects strategic initiatives to delivery work, with status indicators and expandable levels to help leaders identify exceptions and trace execution.
+
+#### Feature portfolio browsing
+
+![Feature dashboard showing card view and planning-quarter filters](ChatGPT%20Image%20Dec%202%2C%202026%2C%2004_49_07%20PM.webp)
+
+Flexible table, timeline and card views support feature discovery, planning alignment and review of work across quarters.
+
 ### Governance and operational maturity
 
 Read-only dashboards, explicit human approval for consequential writes, credential protection, version-controlled configuration, automated quality gates and a development-to-release process are built into the operating model.
@@ -70,6 +86,6 @@ Enterprise AI enablement · AI product and platform leadership · PMO modernizat
 
 ---
 
-*Sanitized external case study. Internal product names, proprietary code, company-sensitive data and internal URLs are excluded. Diagrams are conceptual illustrations, not screenshots.*
+*Sanitized external case study. Internal product names, proprietary code, company-sensitive data and internal URLs are excluded. Architecture diagrams are conceptual illustrations; the selected interface excerpts are screenshots.*
 
 [Return to portfolio](../README.md)
