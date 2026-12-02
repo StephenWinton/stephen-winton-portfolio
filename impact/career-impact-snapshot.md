@@ -13,6 +13,7 @@ This page is a concise, evidence-based view of the scale, complexity, and leader
 | **Leadership depth** | 15+ years leading complex technology programs, distributed teams, delivery operations, and transformation initiatives |
 | **Current level** | Director-level leadership across Shared Services delivery, Agile strategy, coaching, operating improvement, and AI enablement |
 | **Current functional scope** | UI/UX, DevOps, Cloud Engineering, and Database Administration |
+| **AI platform creation** | Conceived, designed and built an [enterprise delivery intelligence ecosystem](../case-studies/enterprise-delivery-intelligence.md) with eight specialized AI agents, 78 reusable skills, executive dashboards and a standardized reporting data layer (documented capability scope) |
 | **PMO enablement scope** | AI-enabled operating capability expanded for use across a **15-person PMO organization** |
 | **Distributed-team scale** | Managed groups of up to **25 testers and developers** across Houston, Philadelphia, St. Louis, and India |
 | **Multi-team delivery** | Managed delivery for **three technology teams** as Lead Delivery Manager |
