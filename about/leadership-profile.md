@@ -34,6 +34,8 @@ I have hands-on experience designing and scaling AI-assisted workflows for plann
 
 ## Selected Evidence of Scope and Impact
 
+- Conceived, designed and built an [enterprise AI-enabled delivery intelligence platform](../case-studies/enterprise-delivery-intelligence.md) combining portfolio analytics, interactive dashboards, historical delivery reporting and a modular AI workflow library of eight agents and 78 skills. Demonstrated product vision, technical integration, governance and change leadership.
+
 - Provide Director-level leadership across Shared Services functions including **UI/UX, DevOps, Cloud Engineering, and Database Administration**, with responsibility for delivery oversight, planning alignment, coaching, risk visibility, and operating improvement.
 - Conceived, built, and scaled an internal AI-enabled PMO capability and led the rollout model—including onboarding, training, office hours, documentation, support, and ongoing improvement—for use across a **15-person PMO organization**.
 - Managed delivery for **three technology teams** and helped lead a successful **multi-year data migration from a data-center environment to AWS**.
