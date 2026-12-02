@@ -44,6 +44,12 @@ The solution expanded from an individual innovation into an adopted PMO capabili
 
 The underlying capability library grew to include dozens of reusable workflows, skills, prompts, and team-specific configurations, creating a repeatable framework rather than a collection of isolated automations.
 
+### Evolution into an integrated delivery intelligence platform
+
+The original AI-enabled operating capability evolved into a broader ecosystem connecting portfolio and program dashboards, historical delivery data, standardized health metrics, feature risk analysis and governed AI workflows. The late-2026 platform documentation describes eight specialized workflow-stage agents and 78 reusable skills, supported by multiple AI clients and a shared reporting data layer.
+
+[Explore the flagship delivery intelligence platform case study](enterprise-delivery-intelligence.md).
+
 ### Business Value
 
 The program helped:
