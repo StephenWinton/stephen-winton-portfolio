@@ -9,6 +9,10 @@ I work at the intersection of **enterprise transformation, strategic program lea
 
 ## Start Here: Selected Case Studies
 
+### [Enterprise AI-Enabled Delivery Intelligence Platform](case-studies/enterprise-delivery-intelligence.md)
+**Flagship achievement: from product vision to an integrated operating platform**  
+I conceived, designed and built an enterprise delivery intelligence ecosystem combining executive dashboards, standardized analytics, historical reporting data and AI-assisted workflows. The documented platform includes eight specialized AI agents and 78 reusable skills.
+
 ### 🚀 [Enterprise AI Enablement](case-studies/enterprise-ai-enablement.md)
 **From experimentation to an adopted operating capability**  
 How I translated recurring PMO and delivery friction into reusable AI-enabled workflows, reporting capabilities, onboarding, and scalable team adoption.
